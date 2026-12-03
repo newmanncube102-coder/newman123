@@ -1,0 +1,11 @@
+{
+  "title": "Newman Ncube Painted Dog Conservation Website",
+  "description": "A friendly chat experience for greeting others and starting a conversation.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
